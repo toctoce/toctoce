@@ -25,7 +25,7 @@ Backend Developer interested in building reliable and maintainable services.
 
 ## Stats
 
-[![Youngkyu's GitHub stats](https://github-readme-stats.vercel.app/api?username=toctoce)](https://github.com/toctoce/github-readme-stats)
+[![Youngkyu's GitHub stats](https://github-stats-extended.vercel.app/api?username=toctoce)](https://github.com/toctoce/github-readme-stats)
 
 ## Contact
 
