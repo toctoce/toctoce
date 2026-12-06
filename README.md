@@ -4,7 +4,7 @@
 
 ## Projects
 
-### [알뿌 — 알고리즘 채점 플랫폼](https://github.com/toctoce/ps-platform)
+### [알뿌 — 알고리즘 채점 플랫폼](https://algorithm.zzanggyu.com)
 
 알고리즘 문제를 풀고, 제출한 코드의 실행 결과를 확인할 수 있는 온라인 채점 서비스입니다.
 
@@ -15,9 +15,9 @@
 - **검색 성능 개선:** 30만 건 데이터에서 인덱스 최적화로 검색 p95 지연 시간을 32.75ms → 1.82ms로 약 94% 단축
 - **배포·운영:** AWS EC2와 Docker 기반 실행 환경 구성 및 서비스 배포·운영
 
-[GitHub](https://github.com/toctoce/ps-platform)
+[서비스](https://algorithm.zzanggyu.com) · [GitHub](https://github.com/toctoce/ps-platform)
 
-### [공공주택 복덕방 — 공공주택 정보 서비스](https://github.com/woowacourse-teams/2026-toadzip)
+### [공공주택 복덕방 — 공공주택 정보 서비스](https://bokduckbang.com)
 
 지도에서 공공임대주택의 위치와 임대 조건, 모집 공고를 함께 확인할 수 있는 서비스입니다.
 
@@ -66,7 +66,7 @@
 
 Backend developer interested in building reliable and maintainable services.
 
-### [Alppu — Algorithm Practice and Online Judge Platform](https://github.com/toctoce/ps-platform)
+### [Alppu — Algorithm Practice and Online Judge Platform](https://algorithm.zzanggyu.com)
 
 An online judge where users can solve algorithm problems, submit code, and view execution results.
 
@@ -77,9 +77,9 @@ An online judge where users can solve algorithm problems, submit code, and view 
 - **Search performance:** Optimized indexes on a dataset of 300,000 records, reducing p95 search latency from 32.75 ms to 1.82 ms (about 94%).
 - **Deployment and operations:** Set up the runtime environment and deployed and operated the service using AWS EC2 and Docker.
 
-[GitHub](https://github.com/toctoce/ps-platform)
+[Live Service](https://algorithm.zzanggyu.com) · [GitHub](https://github.com/toctoce/ps-platform)
 
-### [Bokduckbang — Public Housing Information Service](https://github.com/woowacourse-teams/2026-toadzip)
+### [Bokduckbang — Public Housing Information Service](https://bokduckbang.com)
 
 A map-based service that brings together public rental housing locations, rental terms, and application announcements.
 
